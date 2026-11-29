@@ -25,9 +25,17 @@ Webアプリケーション開発や業務自動化に活用しており、デ�
 
 ---
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=64-HiroByte&amp;theme=tokyonight" width="100%" alt="GitHubの活動サマリー" />
-</p>
+## 📈 Contribution History
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/lifetime.dark.svg" />
+  <img alt="Lifetime Contributions" src="./assets/profile-cards/lifetime.light.svg" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/contributions.dark.svg" />
+  <img alt="GitHub Contributions" src="./assets/profile-cards/contributions.light.svg" width="100%" />
+</picture>
 
 ---
 
