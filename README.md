@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Environmental Domain × Web Development — 化合物の構造式を使ったヘッダー" />
+  <img src="./assets/profile-header.svg" width="100%" alt="Environmental Expertise × Software Engineering — Solving Real-World Problems" />
 </p>
 
 環境分野での実務と業務改善の経験をもとに、Webアプリケーション開発やデータ活用に取り組んでいます。
@@ -153,6 +153,7 @@ Python で作成した自動販売機のCLIアプリです。
 
 - **PressWatch の開発**  
   一般公開に向けた機能改善・検証を進めています。
+
 ---
 
 ## 🤝 What I Value — KDD（困った駆動開発）
